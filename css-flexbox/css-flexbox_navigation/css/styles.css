@@ -14,7 +14,10 @@ a {
 
 ul {
   list-style: none;
-  padding: 0;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: max(10px, 2vw);
 }
 
 .header {
@@ -28,4 +31,10 @@ ul {
   color: #ffffff;
   padding: 5px 14px;
   border-radius: 5px;
+}
+
+.navigation_menu {
+  align-items: left;
+  display: flex;
+  flex-direction: row;
 }
