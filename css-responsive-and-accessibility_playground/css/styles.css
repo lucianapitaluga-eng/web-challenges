@@ -94,6 +94,10 @@ h1 {
 .box--four {
   background-color: lightgray;
 
+  @media (prefers-color-scheme: dark) {
+    background-color: #252629;
+  }
+
   width: 100px;
   height: 100px;
 }
