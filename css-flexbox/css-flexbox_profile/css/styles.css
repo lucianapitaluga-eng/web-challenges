@@ -21,6 +21,8 @@ h2 {
 
 .profile__image {
   object-fit: cover;
+  position: relative;
+  align-self: center;
   border-radius: 999px;
   aspect-ratio: 1 / 1;
   border: solid #3f0097 1px;
