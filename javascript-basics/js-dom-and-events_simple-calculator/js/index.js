@@ -8,6 +8,11 @@ const operand2 = 4;
 // Step 1: Use `document.querySelector` to select each button by its `data-js` attribute.
 
 // --v-- write your code here --v--
+document.querySelector('data-js="add"');
+document.querySelector('data-js="subtract"');
+document.querySelector('data-js="multiply"');
+document.querySelector('data-js="divide"');
+document.querySelector('data-js="exponent"');
 
 // --^-- write your code here --^--
 
