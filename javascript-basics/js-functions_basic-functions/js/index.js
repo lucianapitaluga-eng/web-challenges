@@ -10,11 +10,10 @@ console.clear();
 
 // --v-- write your code here --v--
 const book = {
-title: "Alice in Wonderland"
-author: "Lewis Carroll"
-rating: "5"
-sold_copies: 1_000_000_000
-
+  title: "Alice in Wonderland",
+  author: "Lewis Carroll",
+  rating: "5 stars",
+  sold_copies: 1_000_000_000,
 };
 
 // --^-- write your code here --^--
@@ -34,7 +33,7 @@ Then:
 */
 
 // --v-- write your code here --v--
-console.log
+console.log;
 // --^-- write your code here --^--
 
 /*
@@ -47,5 +46,5 @@ console.log
 */
 
 // --v-- write your code here --v--
-function logBookData
+function logBookData() {}
 // --^-- write your code here --^--
